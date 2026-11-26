@@ -1,0 +1,3 @@
+{"file": ".trellis/tasks/11-26-pm-bot-mvp/design.md", "reason": "架构分层、数据模型、状态机、企微接入与调度设计"}
+{"file": ".trellis/tasks/11-26-pm-bot-mvp/research/wecom-capabilities.md", "reason": "企业微信智能机器人能力与降级方案"}
+{"file": ".trellis/spec/backend/index.md", "reason": "后端目录与分层约定入口"}
